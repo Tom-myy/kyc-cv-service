@@ -1,0 +1,71 @@
+# IDE
+.idea/
+.vscode/
+.continue/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Virtual environments (Python)
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# Testing (Python)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Debug frames (локальные отладочные файлы)
+debug_frames/
+
+# Photos & uploads (фронтенд и бэкенд)
+photos/
+uploads/
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Temporary files
+*.tmp
+*.temp
+*~
+

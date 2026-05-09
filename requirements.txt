@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+httpx
+python-multipart
+opencv-python
+numpy
+Pillow
+face_recognition
+face-recognition-models @ git+https://github.com/ageitgey/face_recognition_models
+pytesseract
+easyocr
+imutils
+python-dateutil
